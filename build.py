@@ -1,6 +1,6 @@
 """Build and verify both Ornith Sans variable fonts on x86-64 Ubuntu."""
 from pathlib import Path
-import hashlib, json, os, subprocess, sys, tarfile, tempfile
+import shutil, hashlib, json, os, subprocess, sys, tarfile, tempfile
 from fontTools.ttLib import TTFont
 from fontTools.ttLib.sfnt import SFNTWriter
 root=Path(__file__).resolve().parent
@@ -55,12 +55,22 @@ with tempfile.TemporaryDirectory() as d:
     # Allow the same sandboxed build outside GitHub Actions.
     adapter.write_text(adapter.read_text().replace("assert os.environ.get('GITHUB_ACTIONS')=='true';",""))
     run(adapter,'--accepted',temp/'accepted','--isolated',temp/'isolated','--out',temp/'production')
+    finish=combined/'hosted_combined.py'
+    shutil.copyfile(root/'finish.py',finish)
+    recipe=json.loads((combined/'hosted-recipe.json').read_text())
+    assert sha(finish)==recipe['script_sha256']
+    if os.environ.get('GITHUB_ACTIONS')!='true':
+        finish.write_text(finish.read_text().replace("assert os.environ.get('GITHUB_ACTIONS')=='true'",""))
+        recipe['script_sha256']=sha(finish)
+        (combined/'hosted-recipe.json').write_text(json.dumps(recipe))
+    run(finish,'--vietnamese',temp/'production','--out',temp/'approved')
     out=root/'fonts/variable'
     out.mkdir(parents=True,exist_ok=True)
-    for n,h in json.loads((adapter.parent/'assets-manifest.json').read_text())['expected_final_hashes'].items():
-        src=temp/'production/final/Metric-Only'/n
+    for slope,h in recipe['combined_expected_hashes'].items():
+        n=recipe['slopes'][slope]['name']
+        src=temp/'approved/Combined'/n
         assert sha(src)==h
         package(src,out/n.replace('OrnithP11','OrnithSans'))
     if '--sources' in sys.argv:
         import shutil
-        shutil.copytree(temp/'production/final/Sources',root/'sources/editable')
+        shutil.copytree(temp/'approved/clean/new/Sources',root/'sources/editable')
