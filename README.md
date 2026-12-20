@@ -6,6 +6,10 @@ Designed by Ærin Gray for teaching materials, musical writing and everyday text
 
 [Variable fonts](fonts/variable) · [Editable masters](sources/editable) · [Design and build notes](documentation/README.md)
 
+## Version 2.001
+
+The italic *fo* pair is tighter in words such as *before* across all nine weights. Upright spacing and all outlines are unchanged. [revision.py](revision.py) verifies the 2.000 baseline, applies the spacing and version changes, and checks both fonts against the approved 2.001 files.
+
 ## Build from source
 
 Use Ubuntu 24.04 on x86-64 with Python 3.11.9 or later in the 3.11 series, DejaVu Sans, and network access for the pinned Fontspector release.

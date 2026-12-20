@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'build.py'
+      - 'revision.py'
       - 'finish.py'
       - 'source.tar.xz.*'
       - 'specimen.py'
