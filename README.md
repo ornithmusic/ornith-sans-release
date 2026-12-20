@@ -2,6 +2,10 @@
 
 Designed by Ærin Gray for teaching materials, musical writing and everyday text. The upright and italic variable fonts span weights 100–900. The family includes Latin, Greek and Vietnamese, with alternate forms for musical accidentals and chord symbols.
 
+![Ornith Sans upright and italic specimen](documentation/specimen.png)
+
+[Variable fonts](fonts/variable) · [Editable masters](sources/editable) · [Design and build notes](documentation/README.md)
+
 ## Build from source
 
 Use Ubuntu 24.04 on x86-64 with Python 3.11.9 or later in the 3.11 series, DejaVu Sans, and network access for the pinned Fontspector release.
@@ -10,10 +14,10 @@ Use Ubuntu 24.04 on x86-64 with Python 3.11.9 or later in the 3.11 series, DejaV
 python3.11 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
-python build.py --sources
+bash sources/build.sh
 ```
 
-The build writes both fonts to `fonts/variable` and expands the current UFO masters and designspaces to `sources/editable`. Omit `--sources` on subsequent builds. The two source archive parts contain the baseline masters, source changes and production tools. Inspect them directly with `cat source.tar.xz.aa source.tar.xz.ab | tar -xJf -` in a separate directory. Intermediate names and review notes describe earlier stages. The script rebuilds those stages to verify the approved shapes and spacing before setting the family name and license. The checks are specific to this revision. Editing the exported masters requires a separate build with updated checks.
+The build writes both fonts to `fonts/variable`. The current UFO masters and designspaces are also checked in under `sources/editable`. The two source archive parts contain the baseline masters, source changes and production tools. Inspect them directly with `cat source.tar.xz.aa source.tar.xz.ab | tar -xJf -` in a separate directory. Intermediate names and review notes describe earlier stages. The script rebuilds those stages to verify the approved shapes and spacing before setting the family name and license. The checks are specific to this revision. Editing the exported masters requires a separate build with updated checks.
 
 ## Credits and license
 
