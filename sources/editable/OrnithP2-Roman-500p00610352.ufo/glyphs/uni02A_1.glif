@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni02A1" format="2">
+  <advance width="520.0"/>
+  <unicode hex="02A1"/>
+  <outline>
+    <contour>
+      <point x="47" y="679" type="line"/>
+      <point x="76" y="696" type="line"/>
+      <point x="107" y="711" type="line"/>
+      <point x="138" y="722" type="line"/>
+      <point x="169" y="731" type="line"/>
+      <point x="201" y="736" type="line"/>
+      <point x="233" y="737" type="line"/>
+      <point x="263.65934065934067" y="736" type="line"/>
+      <point x="295.34065934065933" y="731" type="line"/>
+      <point x="326" y="722" type="line"/>
+      <point x="356" y="710" type="line"/>
+      <point x="386.45" y="695" type="line"/>
+      <point x="419" y="675" type="line"/>
+      <point x="440" y="652" type="line"/>
+      <point x="455" y="631" type="line"/>
+      <point x="468" y="610" type="line"/>
+      <point x="477" y="587" type="line"/>
+      <point x="482.7142857142857" y="563" type="line"/>
+      <point x="485" y="539" type="line"/>
+      <point x="483" y="514" type="line"/>
+      <point x="477" y="491" type="line"/>
+      <point x="468" y="468.5" type="line"/>
+      <point x="456" y="446" type="line"/>
+      <point x="441" y="424" type="line"/>
+      <point x="417" y="399" type="line"/>
+      <point x="388" y="384" type="line"/>
+      <point x="370" y="375" type="line"/>
+      <point x="355" y="365" type="line"/>
+      <point x="341" y="354" type="line"/>
+      <point x="329.64864864864865" y="343.7173913043478" type="line"/>
+      <point x="320.18918918918916" y="333.4347826086956" type="line"/>
+      <point x="311.6756756756757" y="322.2173913043478" type="line"/>
+      <point x="306" y="311" type="line"/>
+      <point x="301" y="299" type="line"/>
+      <point x="297.57142857142856" y="286.90697674418607" type="line"/>
+      <point x="295.85714285714283" y="273.8837209302326" type="line"/>
+      <point x="295" y="259" type="line"/>
+      <point x="295" y="0" type="line"/>
+      <point x="205" y="0" type="line"/>
+      <point x="205" y="261.089552238806" type="line"/>
+      <point x="206" y="284.07462686567163" type="line"/>
+      <point x="210" y="307.05970149253733" type="line"/>
+      <point x="216" y="329" type="line"/>
+      <point x="225" y="350" type="line"/>
+      <point x="236" y="370" type="line"/>
+      <point x="250" y="389" type="line"/>
+      <point x="266" y="406.5151515151515" type="line"/>
+      <point x="283" y="423" type="line"/>
+      <point x="303" y="438" type="line"/>
+      <point x="324" y="451.5" type="line"/>
+      <point x="347" y="465" type="line"/>
+      <point x="363" y="471" type="line"/>
+      <point x="370" y="480" type="line"/>
+      <point x="380" y="493.5" type="line"/>
+      <point x="387" y="507" type="line"/>
+      <point x="392" y="518" type="line"/>
+      <point x="394" y="528.9411764705883" type="line"/>
+      <point x="395" y="538.9705882352941" type="line"/>
+      <point x="394" y="549" type="line"/>
+      <point x="392" y="559" type="line"/>
+      <point x="387" y="570.04" type="line"/>
+      <point x="380" y="582" type="line"/>
+      <point x="371" y="595" type="line"/>
+      <point x="361" y="605" type="line"/>
+      <point x="341.90909090909093" y="617" type="line"/>
+      <point x="319.95454545454544" y="628" type="line"/>
+      <point x="298" y="637" type="line"/>
+      <point x="275.76666666666665" y="643.3" type="line"/>
+      <point x="254.5" y="646" type="line"/>
+      <point x="232.26666666666668" y="648" type="line"/>
+      <point x="211" y="646" type="line"/>
+      <point x="188" y="643" type="line"/>
+      <point x="166" y="637" type="line"/>
+      <point x="142" y="628" type="line"/>
+      <point x="119" y="616" type="line"/>
+      <point x="93" y="601" type="line"/>
+    </contour>
+    <contour>
+      <point x="105" y="173" type="line"/>
+      <point x="415" y="173" type="line"/>
+      <point x="415" y="97" type="line"/>
+      <point x="105" y="97" type="line"/>
+    </contour>
+  </outline>
+</glyph>

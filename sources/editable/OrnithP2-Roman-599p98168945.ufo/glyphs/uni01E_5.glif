@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni01E5" format="2">
+  <advance width="712.489662897381"/>
+  <unicode hex="01E5"/>
+  <outline>
+    <component base="uni0067"/>
+    <component base="uni01E5.tailstroke"/>
+  </outline>
+</glyph>

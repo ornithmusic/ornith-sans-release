@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0198.sculpted" format="2">
+  <outline>
+    <contour>
+      <point x="451" y="618" type="line"/>
+      <point x="549" y="618" type="line"/>
+      <point x="625" y="678"/>
+      <point x="671" y="703" type="qcurve"/>
+      <point x="676" y="743"/>
+      <point x="664" y="804" type="qcurve"/>
+      <point x="669" y="827"/>
+      <point x="699" y="827" type="qcurve"/>
+      <point x="736" y="827" type="line"/>
+      <point x="746" y="875" type="line"/>
+      <point x="709" y="875" type="line"/>
+      <point x="602" y="875"/>
+      <point x="578" y="760" type="qcurve"/>
+      <point x="502" y="658" type="line"/>
+    </contour>
+  </outline>
+</glyph>

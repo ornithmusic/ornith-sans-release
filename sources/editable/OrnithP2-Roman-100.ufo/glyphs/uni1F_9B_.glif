@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F9B" format="2">
+  <advance width="1047.0"/>
+  <unicode hex="1F9B"/>
+  <outline>
+    <component base="uni0397" xOffset="264"/>
+    <component base="uni0314" xOffset="78" yOffset="597"/>
+    <component base="uni0300" xOffset="206" yOffset="628"/>
+    <component base="uni03B9" xOffset="825"/>
+  </outline>
+</glyph>

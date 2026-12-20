@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni01AE.hook" format="2">
+  <outline>
+    <contour>
+      <point x="233.74998092622263" y="65" type="line"/>
+      <point x="209.25001907377737" y="0" type="line"/>
+      <point x="201.25001907377737" y="-38" type="line"/>
+      <point x="188.49996185244527" y="-99.00022888532845"/>
+      <point x="141.74998092622263" y="-99.00022888532845" type="qcurve"/>
+      <point x="105" y="-99.00022888532845" type="line"/>
+      <point x="82.75005722133211" y="-202" type="line"/>
+      <point x="119.50003814755475" y="-205" type="line"/>
+      <point x="283.99977111467155" y="-205"/>
+      <point x="318.7497520408942" y="-38" type="qcurve"/>
+      <point x="345.7497520408942" y="65" type="line"/>
+    </contour>
+  </outline>
+</glyph>

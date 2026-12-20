@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400"/>
+  </axes>
+  <sources>
+    <source filename="OrnithP2-Italic-100.ufo" name="Italic-100" familyname="Ornith P11" stylename="Master 100.00000000 Italic">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Italic-300p00610352.ufo" name="Italic-300p00610352" familyname="Ornith P11" stylename="Master 300.00610352 Italic">
+      <location>
+        <dimension name="Weight" xvalue="300.006104"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Italic-400.ufo" name="Italic-400" familyname="Ornith P11" stylename="Italic">
+      <lib copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Italic-500p00610352.ufo" name="Italic-500p00610352" familyname="Ornith P11" stylename="Master 500.00610352 Italic">
+      <location>
+        <dimension name="Weight" xvalue="500.006104"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Italic-600p01220703.ufo" name="Italic-600p01220703" familyname="Ornith P11" stylename="Master 600.01220703 Italic">
+      <location>
+        <dimension name="Weight" xvalue="600.012207"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Italic-699p98779297.ufo" name="Italic-699p98779297" familyname="Ornith P11" stylename="Master 699.98779297 Italic">
+      <location>
+        <dimension name="Weight" xvalue="699.987793"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Italic-700p01831055.ufo" name="Italic-700p01831055" familyname="Ornith P11" stylename="Master 700.01831055 Italic">
+      <location>
+        <dimension name="Weight" xvalue="700.018311"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Italic-750p00610352.ufo" name="Italic-750p00610352" familyname="Ornith P11" stylename="Master 750.00610352 Italic">
+      <location>
+        <dimension name="Weight" xvalue="750.006104"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Italic-799p99389648.ufo" name="Italic-799p99389648" familyname="Ornith P11" stylename="Master 799.99389648 Italic">
+      <location>
+        <dimension name="Weight" xvalue="799.993896"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Italic-850p01220703.ufo" name="Italic-850p01220703" familyname="Ornith P11" stylename="Master 850.01220703 Italic">
+      <location>
+        <dimension name="Weight" xvalue="850.012207"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Italic-900.ufo" name="Italic-900" familyname="Ornith P11" stylename="Master 900.00000000 Italic">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Ornith P11 Thin Italic" familyname="Ornith P11" stylename="Thin Italic" postscriptfontname="OrnithP11-ThinItalic">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 ExtraLight Italic" familyname="Ornith P11" stylename="ExtraLight Italic" postscriptfontname="OrnithP11-ExtraLightItalic">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 Light Italic" familyname="Ornith P11" stylename="Light Italic" postscriptfontname="OrnithP11-LightItalic">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 Italic" familyname="Ornith P11" stylename="Italic" postscriptfontname="OrnithP11-Italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 Medium Italic" familyname="Ornith P11" stylename="Medium Italic" postscriptfontname="OrnithP11-MediumItalic">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 SemiBold Italic" familyname="Ornith P11" stylename="SemiBold Italic" postscriptfontname="OrnithP11-SemiBoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 Bold Italic" familyname="Ornith P11" stylename="Bold Italic" postscriptfontname="OrnithP11-BoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 ExtraBold Italic" familyname="Ornith P11" stylename="ExtraBold Italic" postscriptfontname="OrnithP11-ExtraBoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 Black Italic" familyname="Ornith P11" stylename="Black Italic" postscriptfontname="OrnithP11-BlackItalic">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

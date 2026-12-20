@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni031B" format="2">
+  <advance width="0.000000" />
+  <unicode hex="031B" />
+  <outline>
+    <contour>
+      <point x="0.014694" y="-32.571991" type="qcurve" />
+      <point x="48.385332" y="-33.988164" />
+      <point x="84.337754" y="-0.708087" type="qcurve" />
+      <point x="124.013600" y="26.686390" />
+      <point x="123.985670" y="88.598816" type="qcurve" />
+      <point x="123.977483" y="106.745562" />
+      <point x="101.318707" y="106.745562" type="qcurve" />
+      <point x="79.368018" y="106.745562" />
+      <point x="76.545783" y="84.328994" type="qcurve" />
+      <point x="77.272651" y="42.698225" />
+      <point x="58.280231" y="26.199210" type="qcurve" />
+      <point x="26.032926" y="27.615383" />
+      <point x="-0.013097" y="29.031557" type="qcurve" />
+      <point x="-8.496402" y="-1.416174" />
+    </contour>
+  </outline>
+</glyph>

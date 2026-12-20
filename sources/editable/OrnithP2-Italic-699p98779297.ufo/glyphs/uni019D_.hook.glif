@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni019D.hook" format="2">
+  <outline>
+    <contour>
+      <point x="91.66673448626653" y="65" type="line"/>
+      <point x="75" y="0" type="line"/>
+      <point x="67" y="-38" type="line"/>
+      <point x="60.16705238773035" y="-71.99804172263646"/>
+      <point x="10.833507120087804" y="-71.99804172263646" type="qcurve"/>
+      <point x="-27.49996185244526" y="-71.99804172263646" type="line"/>
+      <point x="-56.16705238773035" y="-202" type="line"/>
+      <point x="-17.333545267642545" y="-205" type="line"/>
+      <point x="181.33550354500608" y="-205"/>
+      <point x="217.33550354500608" y="-38" type="qcurve"/>
+      <point x="236.33550354500608" y="65" type="line"/>
+    </contour>
+  </outline>
+</glyph>

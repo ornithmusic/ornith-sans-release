@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni01B3.sculpted" format="2">
+  <outline>
+    <contour>
+      <point x="554.7516783585372" y="600" type="line"/>
+      <point x="748.2579531365498" y="600" type="line"/>
+      <point x="790.5068469447697" y="660"/>
+      <point x="817.381989986459" y="685" type="qcurve"/>
+      <point x="817.381989986459" y="725"/>
+      <point x="768.2554355958338" y="765.1247425272875" type="qcurve"/>
+      <point x="768.2554355958338" y="788.1247425272875"/>
+      <point x="805.130883794679" y="788.1247425272875" type="qcurve"/>
+      <point x="849.8813224566354" y="788.1247425272875" type="line"/>
+      <point x="849.8813224566354" y="878.6264018120473" type="line"/>
+      <point x="805.130883794679" y="878.6264018120473" type="line"/>
+      <point x="617.3770502680934" y="878.6264018120473"/>
+      <point x="617.3770502680934" y="742" type="qcurve"/>
+      <point x="583.8768976895155" y="640" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2013" format="2">
+  <advance width="611.084505332547"/>
+  <unicode hex="2013"/>
+  <outline>
+    <contour>
+      <point x="42" y="300.16663275686676" type="line"/>
+      <point x="42" y="261.4166136830894"/>
+      <point x="42" y="224.6664928799122" type="qcurve"/>
+      <point x="44.000101729399795" y="217.166594609312" type="line"/>
+      <point x="53.3335071200878" y="217" type="line"/>
+      <point x="156.91703331395297" y="217"/>
+      <point x="262.1671922646849" y="217" type="qcurve"/>
+      <point x="402.16747201859397" y="217"/>
+      <point x="545.0010172862364" y="217" type="qcurve"/>
+      <point x="554.3343845293698" y="217" type="line"/>
+      <point x="563.2510363600138" y="217.83336724313327" type="line"/>
+      <point x="563.2510363600138" y="256.5833863169106"/>
+      <point x="563.2510363600138" y="293.3335071200878" type="qcurve"/>
+      <point x="561.250934630614" y="300.833405390688" type="line"/>
+      <point x="551.4175292399261" y="301" type="line"/>
+      <point x="447.6673702891942" y="301"/>
+      <point x="343.583844095329" y="301" type="qcurve"/>
+      <point x="201.4169315845532" y="301"/>
+      <point x="60.50003814755474" y="301" type="qcurve"/>
+      <point x="50.416651830644106" y="301" type="line"/>
+    </contour>
+  </outline>
+</glyph>

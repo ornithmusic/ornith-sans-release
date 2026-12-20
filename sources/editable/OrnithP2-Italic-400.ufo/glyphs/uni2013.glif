@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2013" format="2">
+  <advance width="525.0"/>
+  <unicode hex="2013"/>
+  <outline>
+    <contour>
+      <point x="42" y="293" type="line"/>
+      <point x="42" y="260"/>
+      <point x="42" y="227" type="qcurve"/>
+      <point x="42" y="219" type="line"/>
+      <point x="48" y="217" type="line"/>
+      <point x="138" y="217"/>
+      <point x="229" y="217" type="qcurve"/>
+      <point x="351" y="217"/>
+      <point x="475" y="217" type="qcurve"/>
+      <point x="483" y="217" type="line"/>
+      <point x="483" y="225" type="line"/>
+      <point x="483" y="258"/>
+      <point x="483" y="291" type="qcurve"/>
+      <point x="483" y="299" type="line"/>
+      <point x="477" y="301" type="line"/>
+      <point x="387" y="301"/>
+      <point x="296" y="301" type="qcurve"/>
+      <point x="174" y="301"/>
+      <point x="50" y="301" type="qcurve"/>
+      <point x="42" y="301" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni01E5.tailstroke" format="2">
+  <outline>
+    <contour>
+      <point x="337.00022888532845" y="-133.74982833600365" type="qcurve"/>
+      <point x="585.2497138933394" y="-133.74982833600365" type="line"/>
+      <point x="590.2497138933394" y="-133.74982833600365"/>
+      <point x="591.2497138933394" y="-128.74982833600365" type="qcurve"/>
+      <point x="602.7496757457847" y="-70" type="line"/>
+      <point x="603.7496757457847" y="-65"/>
+      <point x="598.7496757457847" y="-65" type="qcurve"/>
+      <point x="352.25017166399635" y="-65" type="line"/>
+      <point x="347.25017166399635" y="-65"/>
+      <point x="346.25017166399635" y="-70" type="qcurve"/>
+      <point x="333.00022888532845" y="-128.74982833600365" type="line"/>
+      <point x="332.00022888532845" y="-133.74982833600365"/>
+    </contour>
+  </outline>
+</glyph>

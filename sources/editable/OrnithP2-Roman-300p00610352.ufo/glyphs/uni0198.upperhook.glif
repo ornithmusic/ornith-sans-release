@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0198.upperhook" format="2">
+  <outline>
+    <contour>
+      <point x="401" y="609" type="line"/>
+      <point x="466" y="609" type="line"/>
+      <point x="567" y="794" type="line"/>
+      <point x="567" y="806"/>
+      <point x="609" y="806" type="qcurve"/>
+      <point x="634" y="802" type="line"/>
+      <point x="634" y="853" type="line"/>
+      <point x="609" y="853" type="line"/>
+      <point x="502" y="853"/>
+      <point x="502" y="794" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

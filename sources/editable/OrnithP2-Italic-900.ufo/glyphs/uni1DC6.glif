@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DC6" format="2">
+  <unicode hex="1DC6"/>
+  <outline>
+    <contour>
+      <point x="-21.86383762218543" y="136" type="line"/>
+      <point x="-22.86383762218543" y="130"/>
+      <point x="-18.86383762218543" y="124" type="qcurve"/>
+      <point x="16.13616237781457" y="67"/>
+      <point x="51.13616237781457" y="11" type="qcurve"/>
+      <point x="61.13616237781457" y="-3"/>
+      <point x="70.13616237781457" y="-20" type="qcurve"/>
+      <point x="77.13616237781457" y="-22"/>
+      <point x="83.13616237781457" y="-21" type="qcurve"/>
+      <point x="88.13616237781457" y="-21" type="line"/>
+      <point x="93.13616237781457" y="-21" type="line"/>
+      <point x="127.13616237781457" y="-21"/>
+      <point x="160.13616237781457" y="-21" type="qcurve"/>
+      <point x="165.13616237781457" y="-21" type="line"/>
+      <point x="170.13616237781457" y="-21" type="line"/>
+      <point x="168.13616237781457" y="-17" type="line"/>
+      <point x="166.13616237781457" y="-12" type="line"/>
+      <point x="139.13616237781457" y="50"/>
+      <point x="112.13616237781457" y="113" type="qcurve"/>
+      <point x="110.13616237781457" y="117" type="line"/>
+      <point x="108.13616237781457" y="121" type="line"/>
+      <point x="105.13616237781457" y="133"/>
+      <point x="98.13616237781457" y="140" type="qcurve"/>
+      <point x="91.13616237781457" y="140"/>
+      <point x="84.13616237781457" y="140" type="qcurve"/>
+      <point x="34.13616237781457" y="140"/>
+      <point x="-15.863837622185429" y="140" type="qcurve"/>
+      <point x="-20.86383762218543" y="140" type="line"/>
+    </contour>
+    <contour>
+      <point x="-149.8774066571101" y="116" type="qcurve"/>
+      <point x="-150.97377543661713" y="110" type="line"/>
+      <point x="-156.08364535122985" y="85"/>
+      <point x="-160.32033087608903" y="63" type="qcurve"/>
+      <point x="-162.06669965559604" y="57" type="line"/>
+      <point x="-163.16306843510307" y="51" type="line"/>
+      <point x="-160.7118580282721" y="49" type="line"/>
+      <point x="-121.06185802827211" y="49"/>
+      <point x="-81.41185802827212" y="49" type="qcurve"/>
+      <point x="-77.51185802827212" y="49" type="line"/>
+      <point x="-24.21185802827211" y="49"/>
+      <point x="29.088141971727893" y="49" type="qcurve"/>
+      <point x="31.280879530741984" y="61"/>
+      <point x="34.12361708975608" y="73" type="qcurve"/>
+      <point x="35.21998586926311" y="79" type="line"/>
+      <point x="40.329855783875814" y="104"/>
+      <point x="44.56654130873498" y="126" type="qcurve"/>
+      <point x="46.312910088242035" y="132" type="line"/>
+      <point x="47.409278867749066" y="138" type="line"/>
+      <point x="44.958068460918085" y="140" type="line"/>
+      <point x="5.3080684609180935" y="140"/>
+      <point x="-34.34193153908191" y="140" type="qcurve"/>
+      <point x="-38.24193153908192" y="140" type="line"/>
+      <point x="-91.54193153908192" y="140"/>
+      <point x="-144.84193153908194" y="140" type="qcurve"/>
+      <point x="-147.034669098096" y="128"/>
+    </contour>
+  </outline>
+</glyph>

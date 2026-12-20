@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DB6" format="2">
+  <advance width="449"/>
+  <unicode hex="1DB6"/>
+  <outline>
+    <component base="uni1DB6.open" xScale="0.52" yScale="0.48" xOffset="22.52" yOffset="462"/>
+  </outline>
+</glyph>

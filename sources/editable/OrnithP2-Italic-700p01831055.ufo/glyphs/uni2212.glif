@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2212" format="2">
+  <advance width="678.3429795538509"/>
+  <unicode hex="2212"/>
+  <outline>
+    <contour>
+      <point x="42" y="290.834804020539" type="line"/>
+      <point x="42" y="254.16763724446992"/>
+      <point x="42" y="217.5003941732913" type="qcurve"/>
+      <point x="53.499453248130735" y="217" type="line"/>
+      <point x="177.83475312091497" y="217"/>
+      <point x="305.5028862176301" y="217" type="qcurve"/>
+      <point x="462.83833866899226" y="217"/>
+      <point x="620.8405764557991" y="217" type="qcurve"/>
+      <point x="631.8405764557991" y="217" type="line"/>
+      <point x="631.6755330549162" y="227.16519597946098" type="line"/>
+      <point x="631.6755330549162" y="263.8323627555301"/>
+      <point x="631.6755330549162" y="300.49960582670866" type="qcurve"/>
+      <point x="621.1759272282075" y="301" type="line"/>
+      <point x="494.8409325125792" y="301"/>
+      <point x="369.1724942587081" y="301" type="qcurve"/>
+      <point x="209.83734696450185" y="301"/>
+      <point x="52.834956599117" y="301" type="qcurve"/>
+      <point x="41.834956599117" y="301" type="line"/>
+    </contour>
+  </outline>
+</glyph>

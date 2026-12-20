@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2C64.hook" format="2">
+  <outline>
+    <contour>
+      <point x="106.83336724313327" y="65" type="line"/>
+      <point x="79.24998092622263" y="0" type="line"/>
+      <point x="71.24998092622263" y="-38" type="line"/>
+      <point x="65.8335071200878" y="-62.582508907628664"/>
+      <point x="16.583386316910634" y="-62.582508907628664" type="qcurve"/>
+      <point x="-23.5" y="-62.582508907628664" type="line"/>
+      <point x="-53.083526193865175" y="-202" type="line"/>
+      <point x="-13.666772633821273" y="-205" type="line"/>
+      <point x="196.1676118955485" y="-205"/>
+      <point x="231.5842637261926" y="-38" type="qcurve"/>
+      <point x="260.75099821245914" y="65" type="line"/>
+    </contour>
+  </outline>
+</glyph>

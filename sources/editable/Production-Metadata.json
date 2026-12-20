@@ -1,0 +1,141 @@
+{
+  "schema": "ornith-source-production-metadata-v1",
+  "private_family": "Ornith P11",
+  "date_epoch_utc": "2026-12-16T00:00:00Z",
+  "outputs": {
+    "Roman": "OrnithP11[wght].ttf",
+    "Italic": "OrnithP11-Italic[wght].ttf"
+  },
+  "stat_weight_axis": {
+    "tag": "wght",
+    "name": "Weight",
+    "ordering": 0,
+    "values": [
+      {
+        "value": 100,
+        "name": "Thin",
+        "flags": 0
+      },
+      {
+        "value": 200,
+        "name": "ExtraLight",
+        "flags": 0
+      },
+      {
+        "value": 300,
+        "name": "Light",
+        "flags": 0
+      },
+      {
+        "value": 400,
+        "name": "Regular",
+        "flags": 2,
+        "linkedValue": 700
+      },
+      {
+        "value": 500,
+        "name": "Medium",
+        "flags": 0
+      },
+      {
+        "value": 600,
+        "name": "SemiBold",
+        "flags": 0
+      },
+      {
+        "value": 700,
+        "name": "Bold",
+        "flags": 0
+      },
+      {
+        "value": 800,
+        "name": "ExtraBold",
+        "flags": 0
+      },
+      {
+        "value": 900,
+        "name": "Black",
+        "flags": 0
+      }
+    ]
+  },
+  "stat_italic_axis": {
+    "tag": "ital",
+    "name": "Italic",
+    "ordering": 1,
+    "Roman": [
+      {
+        "value": 0,
+        "name": "Roman",
+        "flags": 2,
+        "linkedValue": 1
+      }
+    ],
+    "Italic": [
+      {
+        "value": 1,
+        "name": "Italic",
+        "flags": 0
+      }
+    ]
+  },
+  "avar": {
+    "wght": [
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "gasp": {
+    "65535": 15
+  },
+  "script_tags": {
+    "dlng": "Latn",
+    "slng": "Latn,Grek"
+  },
+  "stylistic_set_labels": {
+    "ss01": "Alternate lowercase g",
+    "ss02": "Full-size musical accidentals",
+    "ss03": "Raised chord quality symbols"
+  },
+  "policy": "STAT and identity avar are generated from this editable configuration after Fontmake. gasp, script tags and stylistic labels are compiled from the UFO sources. No reference font binary is read by normal builds.",
+  "public_release_approved": false,
+  "variations_postscript_prefix": {
+    "Roman": "OrnithP11",
+    "Italic": "OrnithP11Italic"
+  },
+  "production_finishing": {
+    "overlap_flags": true,
+    "IUP_tolerance": 0.0,
+    "serialized_full_delta_equivalence_required": true,
+    "outline_direction_changed": true,
+    "outline_direction_policy": "Approved Greek cyclic source registration; exact sealed full-axis winding certificate retained from the measured Greek draft. All historical P7/P8/P9/P10 guards remain unchanged.",
+    "compiled_only_omissions": [
+      "uni0198.upperhook",
+      "uni01B3.upperhook",
+      "uniA7AD.harmonised",
+      "uni026C.harmonised"
+    ],
+    "source_glyph_deletion": false,
+    "p8_region_plan_sha256": "f9d8c2560d3cfbe92af56d3bc06acd994d6faab38caf6b51797b6515e467e31a"
+  },
+  "desktop_export": {
+    "standard_family": "Ornith P11",
+    "Sibelius_per_weight_family": "Ornith P11 Sibelius {weight_name}",
+    "Sibelius_style": "Regular/Italic",
+    "P7_native_static_round_complete": true,
+    "P8_native_execution_claimed": false,
+    "naming_pattern_preserved_from_native_tested_P7": true,
+    "P9_native_execution_claimed": false,
+    "P11_native_execution_claimed": false
+  }
+}

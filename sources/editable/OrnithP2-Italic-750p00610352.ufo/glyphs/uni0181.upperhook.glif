@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0181.upperhook" format="2">
+  <outline>
+    <contour>
+      <point x="278.1297966766763" y="605" type="line"/>
+      <point x="312.12964409809837" y="761.4995804118208" type="line"/>
+      <point x="334.13015904934383" y="866.6265543906253"/>
+      <point x="148.876516248891" y="866.6265543906253" type="qcurve"/>
+      <point x="113.87615387622344" y="866.6265543906253" type="line"/>
+      <point x="92.6257152142669" y="769.4995804118208" type="line"/>
+      <point x="128.37615387622344" y="773.4995804118208" type="line"/>
+      <point x="186.00173557986926" y="773.4995804118208"/>
+      <point x="183.37672604298058" y="761.4995804118208" type="qcurve"/>
+      <point x="149.75186908466986" y="605" type="line"/>
+    </contour>
+  </outline>
+</glyph>

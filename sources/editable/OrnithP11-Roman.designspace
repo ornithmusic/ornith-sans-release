@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400"/>
+  </axes>
+  <sources>
+    <source filename="OrnithP2-Roman-100.ufo" name="Roman-100" familyname="Ornith P11" stylename="Master 100.00000000">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-300p00610352.ufo" name="Roman-300p00610352" familyname="Ornith P11" stylename="Master 300.00610352">
+      <location>
+        <dimension name="Weight" xvalue="300.006104"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-400.ufo" name="Roman-400" familyname="Ornith P11" stylename="Regular">
+      <lib copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-500p00610352.ufo" name="Roman-500p00610352" familyname="Ornith P11" stylename="Master 500.00610352">
+      <location>
+        <dimension name="Weight" xvalue="500.006104"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-525.ufo" name="Roman-525" familyname="Ornith P11" stylename="Master 525.00000000">
+      <location>
+        <dimension name="Weight" xvalue="525"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-549p99389648.ufo" name="Roman-549p99389648" familyname="Ornith P11" stylename="Master 549.99389648">
+      <location>
+        <dimension name="Weight" xvalue="549.993896"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-574p98779297.ufo" name="Roman-574p98779297" familyname="Ornith P11" stylename="Master 574.98779297">
+      <location>
+        <dimension name="Weight" xvalue="574.987793"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-599p98168945.ufo" name="Roman-599p98168945" familyname="Ornith P11" stylename="Master 599.98168945">
+      <location>
+        <dimension name="Weight" xvalue="599.981689"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-600p01220703.ufo" name="Roman-600p01220703" familyname="Ornith P11" stylename="Master 600.01220703">
+      <location>
+        <dimension name="Weight" xvalue="600.012207"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-699p98779297.ufo" name="Roman-699p98779297" familyname="Ornith P11" stylename="Master 699.98779297">
+      <location>
+        <dimension name="Weight" xvalue="699.987793"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-700p01831055.ufo" name="Roman-700p01831055" familyname="Ornith P11" stylename="Master 700.01831055">
+      <location>
+        <dimension name="Weight" xvalue="700.018311"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-750p00610352.ufo" name="Roman-750p00610352" familyname="Ornith P11" stylename="Master 750.00610352">
+      <location>
+        <dimension name="Weight" xvalue="750.006104"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-799p99389648.ufo" name="Roman-799p99389648" familyname="Ornith P11" stylename="Master 799.99389648">
+      <location>
+        <dimension name="Weight" xvalue="799.993896"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-850p01220703.ufo" name="Roman-850p01220703" familyname="Ornith P11" stylename="Master 850.01220703">
+      <location>
+        <dimension name="Weight" xvalue="850.012207"/>
+      </location>
+    </source>
+    <source filename="OrnithP2-Roman-900.ufo" name="Roman-900" familyname="Ornith P11" stylename="Master 900.00000000">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Ornith P11 Thin" familyname="Ornith P11" stylename="Thin" postscriptfontname="OrnithP11-Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 ExtraLight" familyname="Ornith P11" stylename="ExtraLight" postscriptfontname="OrnithP11-ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 Light" familyname="Ornith P11" stylename="Light" postscriptfontname="OrnithP11-Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 Regular" familyname="Ornith P11" stylename="Regular" postscriptfontname="OrnithP11-Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 Medium" familyname="Ornith P11" stylename="Medium" postscriptfontname="OrnithP11-Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 SemiBold" familyname="Ornith P11" stylename="SemiBold" postscriptfontname="OrnithP11-SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 Bold" familyname="Ornith P11" stylename="Bold" postscriptfontname="OrnithP11-Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 ExtraBold" familyname="Ornith P11" stylename="ExtraBold" postscriptfontname="OrnithP11-ExtraBold">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance name="Ornith P11 Black" familyname="Ornith P11" stylename="Black" postscriptfontname="OrnithP11-Black">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2014" format="2">
+  <advance width="816.5575078753106"/>
+  <unicode hex="2014"/>
+  <outline>
+    <contour>
+      <point x="42" y="289.18831535159813" type="line"/>
+      <point x="42" y="258.75062939973026"/>
+      <point x="42" y="225.1264590391999" type="qcurve"/>
+      <point x="45.373998696534024" y="217" type="line"/>
+      <point x="212.12279715332866" y="217"/>
+      <point x="376.5595104298581" y="217" type="qcurve"/>
+      <point x="567.5585377545196" y="217"/>
+      <point x="757.8077939470481" y="217" type="qcurve"/>
+      <point x="770.5575650791812" y="217" type="line"/>
+      <point x="771.5584233467785" y="228.8116846484019" type="line"/>
+      <point x="771.5584233467785" y="259.24937060026974"/>
+      <point x="771.5584233467785" y="292.87354096080014" type="qcurve"/>
+      <point x="768.1844246502444" y="301" type="line"/>
+      <point x="602.1853973255828" y="301"/>
+      <point x="437.7486840490534" y="301" type="qcurve"/>
+      <point x="245.93711380839272" y="301"/>
+      <point x="55.750629399730244" y="301" type="qcurve"/>
+      <point x="43.000858267597195" y="301" type="line"/>
+    </contour>
+  </outline>
+</glyph>

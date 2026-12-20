@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni25CC" format="2">
+  <advance width="680.0"/>
+  <unicode hex="25CC"/>
+  <outline>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="575.0" yOffset="221"/>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="544.0" yOffset="338"/>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="458.0" yOffset="425"/>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="340.0" yOffset="456"/>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="223.0" yOffset="425"/>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="136.0" yOffset="338"/>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="105.0" yOffset="221"/>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="136.0" yOffset="104"/>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="222.0" yOffset="17"/>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="340.0" yOffset="-14"/>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="458.0" yOffset="17"/>
+    <component base="uni0307" xScale="0.80950927734375" yScale="0.80950927734375" xOffset="544.0" yOffset="103"/>
+  </outline>
+</glyph>
