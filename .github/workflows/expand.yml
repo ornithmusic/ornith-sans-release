@@ -1,0 +1,21 @@
+name: Expand release sources
+on:
+  push:
+    paths: ['.github/workflows/expand.yml']
+permissions:
+  contents: write
+jobs:
+  expand:
+    if: github.repository == 'ornithmusic/ornith-sans-release' && github.ref == 'refs/heads/main' && github.event.before == '45d57ef03a660d7467b73be1f47c513423806e6f'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: |
+          python3 extract.py
+          test "$(find sources/editable -type f | wc -l)" -eq 32347
+          git add -f sources/editable
+          test "$(git diff --cached --name-only | wc -l)" -eq 32347
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm 'Expand the verified 32,347 editable UFO and designspace source files'
+          git push origin HEAD:main
