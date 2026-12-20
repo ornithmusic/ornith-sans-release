@@ -1,5 +1,6 @@
 """Build and verify both Ornith Sans variable fonts on x86-64 Ubuntu."""
 from pathlib import Path
+from revision import revise
 import shutil, hashlib, json, os, subprocess, sys, tarfile, tempfile
 from fontTools.ttLib import TTFont
 from fontTools.ttLib.sfnt import SFNTWriter
@@ -35,7 +36,7 @@ def package(src,dest):
             assert len(b.getGlyphOrder())==1242 and len(b.getBestCmap())==1191
             assert len(b['fvar'].instances)==9 and b['name'].getDebugName(0)==notice
             assert not any('P11' in r.toUnicode() for r in b['name'].names)
-            print(dest.name,sha(dest),notice,flush=True)
+            print("Baseline",dest.name,sha(dest),notice,flush=True)
 if not __debug__: raise RuntimeError('Checks require normal Python mode')
 with tempfile.TemporaryDirectory() as d:
     temp=Path(d).resolve()
@@ -70,7 +71,10 @@ with tempfile.TemporaryDirectory() as d:
         n=recipe['slopes'][slope]['name']
         src=temp/'approved/Combined'/n
         assert sha(src)==h
-        package(src,out/n.replace('OrnithP11','OrnithSans'))
+        dest=out/n.replace('OrnithP11','OrnithSans')
+        package(src,dest)
+        dest.write_bytes(revise(dest.read_bytes(), 'Italic' in n))
+        print('2.001',dest.name,sha(dest),flush=True)
     if '--sources' in sys.argv:
         import shutil
         shutil.copytree(temp/'approved/clean/new/Sources',root/'sources/editable')
