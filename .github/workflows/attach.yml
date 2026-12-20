@@ -1,0 +1,34 @@
+name: Attach verified fonts and specimen
+on:
+  push:
+    paths: ['.github/workflows/attach.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  attach:
+    if: github.repository == 'ornithmusic/ornith-sans-release' && github.ref == 'refs/heads/main' && github.event.before == '3ae0c27484162135d3bff3dad33bf6ca8a798f59'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: Ornith-Sans
+          run-id: 50609807363
+          github-token: ${{ github.token }}
+          path: out
+      - run: |
+          cmp OFL.txt out/OFL.txt
+          mkdir -p fonts/variable
+          cp out/fonts/variable/*.ttf fonts/variable/
+          cp out/documentation/specimen.png documentation/
+          sha256sum -c <<'EOF'
+          634b28b4fd185f94984662de420589fc92d68cb1748145664ea8fbf5a42ee9f0  fonts/variable/OrnithSans[wght].ttf
+          21906cfda043cd600a573675610519d6a5f39541bfd505241e84f3098a43a506  fonts/variable/OrnithSans-Italic[wght].ttf
+          EOF
+          git add -- fonts/variable/*.ttf documentation/specimen.png
+          test "$(git diff --cached --name-only | wc -l)" -eq 3
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm 'Include Ornith Sans 2.000 variable fonts and specimen'
+          git push origin HEAD:main
